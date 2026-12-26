@@ -15,7 +15,7 @@ In fact, the Coruna chain is not completed, it just redirects straight to SilkPa
 
 Also the 26.6+ chain is undeveloped, only probes with addrof-only.
 
-So this is actually targeting 18.0-26.5, with up to A18 Pro support.
+So this is actually targeting 17.2.1-26.5, with up to A18 Pro support.
 
 
 IoC: 
